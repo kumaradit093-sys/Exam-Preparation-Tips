@@ -1,0 +1,308 @@
+/* =========================
+   Complete stylesheet for your page (Revised)
+   Palette: Cyan Blue Background (rgb(7,177,224))
+   ========================= */
+
+/* Color tokens */
+:root {
+  --bg: rgb(7,177,224);
+  --text: #f5fbfc;          /* off-white text for readability */
+  --muted: #d0e6ec;         /* softer secondary text */
+  --accent: #4fd3b4;        /* calmer mint accent */
+  --line: rgba(255,255,255,0.2);
+}
+
+/* BASE */
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  padding: 32px 20px;
+  font-family: "Poppins", "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(145deg, rgb(7,177,224), rgb(3,114,145));
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.75;
+}
+
+/* LAYOUT WRAPPER */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* HEADER */
+.header {
+  background: rgba(0,0,0,0.2);
+  backdrop-filter: blur(6px);
+  padding: 22px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+/* site title */
+.header-content h1 {
+  margin: 0;
+  font-size: 46px;
+  line-height: 1.1;
+  color: var(--text);
+  font-weight: 700;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* nav */
+.navigation {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.navigation a {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 18px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+  font-weight: 600;
+}
+
+.navigation a:hover {
+  background: rgba(255,255,255,0.12);
+  color: var(--accent);
+}
+
+/* GENERIC SECTION HEADINGS (H2) */
+h2 {
+  font-size: 36px;
+  color: #ffffff;
+  margin: 10px 0 16px 0;
+  display: inline-block;
+  border-bottom: 3px solid var(--accent);
+  padding-bottom: 8px;
+}
+
+/* Subheadings (H4) */
+h4 {
+  font-size: 22px;
+  color: var(--accent);
+  margin: 20px 0 10px 0;
+  padding-left: 10px;
+  border-left: 4px solid var(--accent);
+  font-weight: 600;
+}
+
+/* Paragraphs */
+main p {
+  font-size: 19px;
+  color: var(--text);
+  margin-bottom: 18px;
+  text-align: justify;
+}
+
+/* Lists */
+ul, ol {
+  font-size: 18px;
+  color: var(--muted);
+  margin-left: 30px;
+  line-height: 1.7;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+/* Accent text */
+strong {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* ---------- PASSWORDS ---------- */
+.password {
+  margin-top: 40px;
+}
+.pw-sub {
+  color: var(--muted);
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+.pw-block {
+  margin-top: 22px;
+}
+.pw-block p {
+  font-size: 18px;
+}
+.pw-list li {
+  font-size: 18px;
+}
+
+/* ---------- 2FA ---------- */
+.two-factor {
+  margin-top: 42px;
+}
+.tf-block p,
+.tf-list li {
+  font-size: 18px;
+  color: var(--muted);
+}
+
+/* ---------- UPDATES & BACKUPS ---------- */
+.updates-backups {
+  margin-top: 42px;
+}
+.ub-block p,
+.ub-list li {
+  font-size: 18px;
+  color: var(--muted);
+}
+
+/* ---------- PRIVACY ---------- */
+.privacy-section {
+  margin-top: 42px;
+}
+.pr-sub,
+.pr-list li {
+  font-size: 18px;
+  color: var(--muted);
+}
+
+/* ---------- ENCRYPTION ---------- */
+.encryption-section {
+  margin-top: 42px;
+}
+.enc-sub,
+.enc-list li {
+  font-size: 18px;
+  color: var(--muted);
+}
+
+/* ---------- IDENTIFY ATTACKS / RADAR / RESPONSE ---------- */
+.attack-id, .avoid-radar, .incident-response {
+  margin-top: 42px;
+}
+.aid-list, .radar-list, .ir-list {
+  font-size: 18px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.aid-list li, .radar-list li, .ir-list li {
+  margin-bottom: 10px;
+}
+
+/* ---------- EXAM PREPARATION ---------- */
+.exam-prep {
+  margin-top: 50px;
+  line-height: 1.8;
+  color: var(--text);
+}
+
+.exam-prep h2 {
+  font-size: 36px;
+  border-bottom: 3px solid var(--accent);
+  padding-bottom: 8px;
+}
+
+.exam-prep h4 {
+  font-size: 22px;
+  color: var(--accent);
+  border-left: 3px solid var(--accent);
+  padding-left: 10px;
+}
+
+.ep-intro, .exam-prep p {
+  font-size: 19px;
+  color: var(--text);
+}
+
+.ep-list, .ep-plan {
+  font-size: 18px;
+  color: var(--muted);
+}
+
+/* final takeaway */
+.ep-takeaway {
+  font-style: italic;
+  color: var(--muted);
+  font-size: 18px;
+  margin-top: 20px;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+
+/* ---------- TABLE ---------- */
+.pw-table-wrap {
+  margin-top: 20px;
+  overflow-x: auto;
+}
+
+.pw-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 17px;
+  color: var(--text);
+}
+
+.pw-table thead th {
+  color: var(--accent);
+  padding: 12px;
+  border-bottom: 2px solid rgba(255,255,255,0.2);
+}
+
+.pw-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+  margin-top: 60px;
+  padding: 30px 20px;
+  background: rgba(0,0,0,0.2);
+  border-radius: 10px;
+  color: var(--text);
+}
+
+.footer h3, .footer h4 {
+  color: var(--accent);
+}
+
+.footer p, .footer li {
+  color: var(--muted);
+  font-size: 17px;
+}
+
+.footer a {
+  color: var(--text);
+  text-decoration: none;
+}
+.footer a:hover {
+  color: var(--accent);
+}
+
+.footer-end {
+  border-top: 1px solid rgba(255,255,255,0.2);
+  margin-top: 20px;
+  padding-top: 10px;
+  font-size: 15px;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 780px) {
+  .header-content h1 { font-size: 32px; }
+  h2 { font-size: 28px; }
+  main p, ul, ol { font-size: 17px; }
+}
